@@ -1,0 +1,9 @@
+cat << 'EOF' > .dockerignore
+target/
+.git/
+.mvn/
+mvnw
+mvnw.cmd
+.idea/
+*.iml
+EOF
